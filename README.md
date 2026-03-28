@@ -59,18 +59,6 @@ python book_scraper.py
 Output produced:
 - `book_data.csv` — cleaned dataset ready for analysis
 
----
-
-## 🐛 Bugs Fixed from Original Draft
-
-| # | Bug | Fix |
-|---|-----|-----|
-| 1 | `is_available` stored raw text instead of `True/False` | Changed to `availability.lower() == "in stock"` |
-| 2 | `print(all_books)` inside the book loop | Removed from inner loop |
-| 3 | `drop_duplicates()` called *after* CSV export | Moved before `to_csv()` |
-| 4 | No `timeout` on `requests.get()` | Added `timeout=10` |
-| 5 | `time.sleep()` commented out | Uncommented, placed between pages |
-| 6 | URL and page count hardcoded in loop body | Moved to named constants at top |
 
 ---
 
